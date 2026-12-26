@@ -1,0 +1,20 @@
+[project]
+name = "ovoz-studio"
+version = "1.0.0"
+description = "O'zbekcha matnni ovozga aylantiruvchi ilova"
+requires-python = ">=3.10"
+dependencies = [
+    "flet>=1.1,<2",
+    "flet-audio>=1.1,<2",
+    "edge-tts>=7.2",
+]
+
+[tool.flet]
+org = "uz.ovozstudio"
+product = "Ovoz Studio"
+company = "Ovoz Studio"
+copyright = "Copyright (C) 2026 Ovoz Studio"
+desktop_flavor = "full"
+
+[tool.flet.android]
+permissions = ["INTERNET"]
